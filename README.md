@@ -1,6 +1,6 @@
-# AquaWatch
+# PaipSense
 
-AquaWatch is an Android app that helps you monitor water pipes and find
+PaipSense is an Android app that helps you monitor water pipes and find
 leaks early. It shows water flow and pressure, sends leak alerts, and
 estimates the cost of leaks.
 
@@ -17,7 +17,7 @@ miss a leak or give a false alarm.
 1. On your phone, open the [Releases page](https://github.com/GoldProxima/AquaWatch-App/releases).
 2. Under the newest version, tap the `.apk` file to download it.
 3. Open the file. If Android asks, allow your browser to install apps.
-4. Open AquaWatch, create an account and allow notifications.
+4. Open PaipSense, create an account and allow notifications.
 
 ## Some data is simulated
 
