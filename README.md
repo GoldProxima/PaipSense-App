@@ -14,7 +14,7 @@ miss a leak or give a false alarm.
 
 ## How to install
 
-1. On your phone, open the [Releases page](https://github.com/GoldProxima/AquaWatch-App/releases).
+1. On your phone, open the [Releases page](https://github.com/GoldProxima/PaipSense-App/releases).
 2. Under the newest version, tap the `.apk` file to download it.
 3. Open the file. If Android asks, allow your browser to install apps.
 4. Open PaipSense, create an account and allow notifications.
